@@ -1,0 +1,26 @@
+export const mockFields = [
+  {
+    id: 'greenhouse-tomatoes',
+    name: 'Field A: Greenhouse Tomatoes',
+    shortName: 'Greenhouse Tomatoes',
+    subtitle: 'Field A · Greenhouse Tomatoes',
+    targetMoisture: 55,
+    soilMoisture: 42,
+    tempC: 24,
+    rainMm: 2,
+    humidity: 62,
+    rainProbability: (rainMm) => Math.min(95, Math.round(rainMm * 7 + 12)),
+  },
+  {
+    id: 'rkatsiteli-vineyard',
+    name: 'Field B: Rkatsiteli Vineyard',
+    shortName: 'Rkatsiteli Vineyard',
+    subtitle: 'Field B · Rkatsiteli Vineyard',
+    targetMoisture: 45,
+    soilMoisture: 48,
+    tempC: 27,
+    rainMm: 0,
+    humidity: 54,
+    rainProbability: (rainMm) => Math.min(95, Math.round(rainMm * 7 + 8)),
+  },
+]
